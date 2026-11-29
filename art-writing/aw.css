@@ -16,14 +16,15 @@ html {
 
 body {
 margin: 0 0;
-width: 60vw;
+width: 40vw;
 background-color: green;
 font-family: FifteenTwenty;
 font-size: 17px;
 letter-spacing: -1px;
-color: rgba(0, 0, 0, 0.65);
+color: rgba(0, 0, 0, 0.45);
 padding: 2%;
 overflow: scroll;
+text-align: justify;
 }
 
 @font-face {
@@ -37,7 +38,7 @@ overflow: scroll;
 
 
 a {
-color: rgba(0, 0, 0, 0.65);
+color: rgba(0, 0, 0, 0.55);
 text-decoration-style: dashed;
 
 
