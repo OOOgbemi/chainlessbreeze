@@ -38,7 +38,7 @@ background-size: cover;
 
 a {
 padding: 5px;
-border: 4px ridge lavender;
+border: 4px ridge honeydew;
 text-decoration: none;
 color: black;
 background-image: radial-gradient(aliceblue, whitesmoke);
@@ -211,6 +211,13 @@ display: block;
 
 
 #vanish {
+
+display: none;
+
+
+}
+
+#ss {
 
 display: none;
 
