@@ -208,3 +208,22 @@ display: none;
 
 
 }
+
+#ss {
+  position: fixed;
+  left: 7%;
+  bottom: 10%;
+  color: black;
+  background: yellow;
+  padding: 12px;
+  background-clip: padding-box;
+  border-image-slice: 16;
+  border-image-width: 16px;
+  border-image-repeat: stretch;
+  border-style: solid;
+  border-color: transparent;
+  image-rendering: pixelated;
+  border-image-source: url("./tsem-assets/NoMoon-border-1.png");
+
+
+}
